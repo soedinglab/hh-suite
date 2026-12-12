@@ -23,7 +23,7 @@
 // When a key/data pair is added (e.g. with Add()) the array index i for the key (0<=i<num_slots) 
 // is calculated with the HashValue() function. 
 // When data is to be retrieved for key (e.g. with Show()) the hash value for key is calculated and
-// the corresponding list (=slot) is searched for the occurence of the key. 
+// the corresponding list (=slot) is searched for the occurrence of the key. 
 // Array elements of hash values that have no keys associated yet contain the null pointer 
 // for faster rejection of undefined keys.
 // 
